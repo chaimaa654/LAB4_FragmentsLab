@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FragmentsLab</string>
+    <string name="btn_fragment_1">Fragment 1</string>
+    <string name="btn_fragment_2">Fragment 2</string>
+    <string name="fragment_one_text">Fragment One</string>
+    <string name="btn_hello">Dire bonjour</string>
+    <string name="hello_message">Bonjour Chaimaa !</string>
+    <string name="value_label">Valeur : %1$d</string>
+</resources>
